@@ -1,0 +1,15 @@
+# build artifacts
+build/
+*.o
+*.obj
+*.exe
+*.out
+
+# OS junk
+.DS_Store
+
+# datasets (ne pas publier)
+*.fft
+*.hist
+*.png
+data/
